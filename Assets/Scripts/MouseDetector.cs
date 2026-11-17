@@ -1,14 +1,10 @@
-using System;
-using System.Collections.Generic;
-using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class MouseDetector : MonoBehaviour
 {
-    private bool isHovered;
     [SerializeField] private Camera targetCamera;
-    [SerializeField] private GameObject cube; 
+
     void Update()
     {
         if (Mouse.current == null) return;
@@ -17,16 +13,28 @@ public class MouseDetector : MonoBehaviour
 
         Ray ray = targetCamera.ScreenPointToRay(mousePosition);
 
-        //cube.transform.position = ray.origin;
-
-        if (Physics.Raycast(ray, out RaycastHit hit) &&
-            hit.collider.gameObject == gameObject)
+        if (Physics.Raycast(ray, out RaycastHit hit))
         {
-            Debug.Log("1"); // Myszka nad obiektem
+            if (hit.collider.gameObject.CompareTag("Interable"))
+            {
+                Debug.Log("1");
 
-            if (Mouse.current.leftButton.wasPressedThisFrame)
-                Debug.Log("2"); // Kliknięto obiekt
+                if (Mouse.current.leftButton.wasPressedThisFrame)
+                {
+                    if(hit.collider.gameObject.GetComponent<DoorBehaviur>() != null)
+                    {
+                        DoorBehaviur door = hit.collider.gameObject.GetComponent<DoorBehaviur>();
+                        door.Change();
+                        Debug.Log("2");
+                    }
+                    
+                    
+
+                    
+                       
+                    
+                }
+            }
         }
     }
 }
-
