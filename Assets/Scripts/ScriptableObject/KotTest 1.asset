@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e55df510a1a58241a8b18c7258c8a4d, type: 3}
+  m_Name: KotTest 1
+  m_EditorClassIdentifier: Assembly-CSharp::CatScritpableObject
+  Name: Adrian
+  Dialogs:
+  - 1
+  - 2
+  - 3
+  catobeject: {fileID: 353096960516987659, guid: b76fbc07844d746409fbfa5aff91015b, type: 3}
