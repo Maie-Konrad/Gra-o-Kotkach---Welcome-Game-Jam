@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32149e4df19da4d4ca01f64806dd5e1e, type: 3}
+  m_Name: Test
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueAsset
+  startNodeId: a2839f5d-755f-4e28-aee8-fbc1600b88d8
+  nodes:
+  - nodeId: 548c7ca9-cbe0-438f-9706-4d670b4f3f47
+    text: AAAAA
+    editorPosition: {x: 890.4, y: 45.6}
+    choices: []
+  - nodeId: 9a91f9e0-ed75-457f-9968-e5a4d2a3299b
+    text: 1
+    editorPosition: {x: 572, y: 68}
+    choices:
+    - label: 1
+      targetNodeId: 548c7ca9-cbe0-438f-9706-4d670b4f3f47
+    - label: nic
+      targetNodeId: 
+  - nodeId: a2839f5d-755f-4e28-aee8-fbc1600b88d8
+    text: yEEE
+    editorPosition: {x: 242.4, y: 186.40001}
+    choices:
+    - label: "wyb\xF3r 1"
+      targetNodeId: 9a91f9e0-ed75-457f-9968-e5a4d2a3299b
+    - label: "wyb\xF3r 2"
+      targetNodeId: 8ac462bc-edc5-4b53-9216-48adcabe253a
+    - label: "wyb\xF3r 3"
+      targetNodeId: 589bd3fd-5627-4833-9300-e03603f63221
+  - nodeId: 589bd3fd-5627-4833-9300-e03603f63221
+    text: 3
+    editorPosition: {x: 572, y: 371.2}
+    choices: []
+  - nodeId: 8ac462bc-edc5-4b53-9216-48adcabe253a
+    text: 2
+    editorPosition: {x: 835.2, y: 269.6}
+    choices:
+    - label: 1
+      targetNodeId: 
+    - label: 2
+      targetNodeId: 
